@@ -123,7 +123,7 @@ legend { padding: 0; }
 .film-copy { max-width: 46rem; }
 .hero-place { display: inline-flex; gap: .3rem; align-items: center; margin-bottom: .8rem; font-size: .85rem; color: #fff6e5; }
 .hero-place .icon { width: 1rem; height: 1rem; }
-.film h1 { font: 570 clamp(2.7rem, 11vw, 6.9rem)/1.09 var(--heading); color: #fff7e7; }
+.film h1 { font: 570 clamp(2.7rem, 11vw, 6.9rem)/1.09 var(--heading); color: #a7d2ff; }
 .film-description { margin: .75rem 0 1.2rem; max-width: 26rem; color: #fff5e6; font-size: .94rem; }
 .film .btn { min-height: 3.05rem; }
 .visually-hidden {
