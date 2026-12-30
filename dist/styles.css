@@ -313,7 +313,7 @@ body:has(dialog[open]) { overflow: hidden; }
   .group-shortcut .icon { width: 1.15rem; height: 1.15rem; }
   .film { min-height: clamp(33rem, 76svh, 50rem); padding: 4rem 5%; border-radius: 1.75rem; }
   .film::after { background: linear-gradient(270deg, #101c13c4, #101c1340 45%, transparent 78%), linear-gradient(0deg, #1420158c, transparent 56%); }
-  .film h1 { font-size: clamp(4.25rem, 7.1vw, 7.35rem); }
+  .film h1 { font-size: clamp(4.75rem, 8vw, 8rem); }
   .film-description { font-size: 1.03rem; }
   .shell { width: min(100% - 5rem, 76rem); }
   .section { padding-block: 5.25rem; }
@@ -343,7 +343,7 @@ body:has(dialog[open]) { overflow: hidden; }
 .skip-tour { min-height: 2.75rem; }
 .film-copy { max-width: 52rem; }
 @media (max-width: 650px) {
-  .film-copy h1 { font-size: clamp(1.85rem, 9.2vw, 2.75rem); }
+  .film-copy h1 { font-size: clamp(2.15rem, 10vw, 3.1rem); }
 }
 .film .btn { margin-top: .9rem; }
 .tour-anchor { display: block; height: 0; }
